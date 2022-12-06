@@ -23,8 +23,9 @@ uniform float time;
 uniform vec2 resolution;
 out vec4 fragColor;
 void main() {
-  vec2 uv = gl_FragCoord.xy / resolution.xy;
-  fragColor = vec4(abs(1.0 - mod(time, 2.f)), mod(uv.x, 1.f), mod(uv.y, 1.f), 1.0);
+  vec2 uv = gl_FragCoord.xy/resolution.xy;
+  vec3 col = 0.5 + 0.5*cos(time+uv.xyx+vec3(0,2,4));
+  fragColor = vec4(col,1.0);
 }
 "); // load a basic shader from source into first layer
 ~visuals.sendMsg('/tex', 0, "shaders/shadertoy/Water.frag"); // load shader from file into first layer
