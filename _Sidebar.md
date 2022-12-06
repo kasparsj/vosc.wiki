@@ -11,3 +11,5 @@
 [Camera commands](4.-Camera-commands)
 
 [Texture commands](5.-Texture-commands)
+
+[Geometry commands](6.-Geometry-commands)
