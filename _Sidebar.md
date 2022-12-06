@@ -4,7 +4,7 @@
 
 [Command overview](02.-Command-overview)
 
-# Command Reference
+# Commands
 
 [Setup commands](03.-Setup-commands)
 
@@ -23,3 +23,7 @@
 [Light commands](10.-Light-commands)
 
 [Material commands](11.-Material-commands)
+
+# Constants
+
+[Constants](12.-Constants)
