@@ -4,7 +4,7 @@
 
 [Command overview](2.-Command-overview)
 
-# Commands
+# Command Reference
 
 [Setup](2.-Setup)
 
