@@ -17,3 +17,5 @@
 [Shader commands](7.-Shader-commands)
 
 [Layer commands](8.-Layer-commands)
+
+[Variable commands](8.-Variable-commands)
