@@ -9,3 +9,5 @@
 [Setup commands](3.-Setup-commands)
 
 [Camera commands](4.-Camera-commands)
+
+[Texture commands](5.-Texture-commands)
