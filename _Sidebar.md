@@ -1,29 +1,27 @@
-# Getting started
+# Home
 
-[Getting started](01.-Getting-started)
-
-[Command overview](02.-Command-overview)
+[Home](Home)
 
 # Commands
 
-[Setup commands](03.-Setup-commands)
+[Setup commands](Setup-commands)
 
-[Camera commands](04.-Camera-commands)
+[Camera commands](Camera-commands)
 
-[Texture commands](05.-Texture-commands)
+[Texture commands](Texture-commands)
 
-[Geometry commands](06.-Geometry-commands)
+[Geometry commands](Geometry-commands)
 
-[Shader commands](07.-Shader-commands)
+[Shader commands](Shader-commands)
 
-[Layer commands](08.-Layer-commands)
+[Layer commands](Layer-commands)
 
-[Variable commands](09.-Variable-commands)
+[Variable commands](Variable-commands)
 
-[Light commands](10.-Light-commands)
+[Light commands](Light-commands)
 
-[Material commands](11.-Material-commands)
+[Material commands](Material-commands)
 
 # Constants
 
-[Constants](12.-Constants)
+[Constants](Constants)
