@@ -1,23 +1,25 @@
 # Getting started
 
-[Getting started](1.-Getting-started)
+[Getting started](01.-Getting-started)
 
-[Command overview](2.-Command-overview)
+[Command overview](02.-Command-overview)
 
 # Command Reference
 
-[Setup commands](3.-Setup-commands)
+[Setup commands](03.-Setup-commands)
 
-[Camera commands](4.-Camera-commands)
+[Camera commands](04.-Camera-commands)
 
-[Texture commands](5.-Texture-commands)
+[Texture commands](05.-Texture-commands)
 
-[Geometry commands](6.-Geometry-commands)
+[Geometry commands](06.-Geometry-commands)
 
-[Shader commands](7.-Shader-commands)
+[Shader commands](07.-Shader-commands)
 
-[Layer commands](8.-Layer-commands)
+[Layer commands](08.-Layer-commands)
 
-[Variable commands](9.-Variable-commands)
+[Variable commands](09.-Variable-commands)
 
 [Light commands](10.-Light-commands)
+
+[Material commands](11.-Material-commands)
