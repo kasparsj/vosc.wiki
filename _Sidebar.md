@@ -1,6 +1,6 @@
-# Overview
+# Getting started
 
-[Overview](1.-Overview)
+[Getting started](1.-Getting-started)
 
 # Commands
 
