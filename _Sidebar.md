@@ -18,4 +18,4 @@
 
 [Layer commands](8.-Layer-commands)
 
-[Variable commands](8.-Variable-commands)
+[Variable commands](9.-Variable-commands)
