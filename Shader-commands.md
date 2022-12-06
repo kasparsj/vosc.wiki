@@ -15,6 +15,18 @@ Arguments:
 - **target** (int|string) layer index or wildcard, e.g. "*"
 - **path** (string) path
 
+Examples:
+```supercollider
+~visuals.sendMsg('/shader', 0, "
+#version 150
+out vec4 fragColor;
+void main() {
+  fragColor = vec4(1.0, 0, 0, 1.0);
+}
+"); // load a basic shader from source into first layer
+~visuals.sendMsg('/tex', 0, "shaders/shadertoy/Water.frag"); // load water shader into first layer
+```
+
 ### Shader var
 
 `/shader/var`
