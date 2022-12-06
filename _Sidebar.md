@@ -2,7 +2,7 @@
 
 [Overview](1.-Overview)
 
-# Reference
+# Commands
 
 [Setup](2.-Setup)
 
