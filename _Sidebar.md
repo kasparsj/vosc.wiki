@@ -15,3 +15,5 @@
 [Geometry commands](6.-Geometry-commands)
 
 [Shader commands](7.-Shader-commands)
+
+[Layer commands](8.-Layer-commands)
