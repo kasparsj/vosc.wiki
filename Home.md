@@ -16,8 +16,6 @@
 
 - `d` toggle debug view
 
-- `g` toggle OpenGL info
-
 # Command overview
 
 ## Setup
