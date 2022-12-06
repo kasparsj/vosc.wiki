@@ -19,10 +19,10 @@
 # Command overview
 
 ## Setup
-- `/mic` [Setup microphone input](#setup-microphone)
-- `/sound/data` [Update sound data from SC](#sound-data)
-- `/layers` [Setup layers](#setup-layers)
-- `/layers/layout` [Change layout](#change-layout)
+- `/mic` [Setup microphone input](Setup-commands#setup-microphone)
+- `/sound/data` [Update sound data from SC](Setup-commands#sound-data)
+- `/layers` [Setup layers](Setup-commands#setup-layers)
+- `/layers/layout` [Change layout](Setup-commands#change-layout)
 
 ## Camera
 - `/cam` [Use camera](#use-camera)
