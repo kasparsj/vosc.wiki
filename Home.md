@@ -92,8 +92,6 @@
 
 # Constants
 
-[Layouts](Constants#layouts)
-
-[Source types](Constants#source-types)
-
-[3D primitives](Constants#3d-primitives)
+- [Layouts](Constants#layouts)
+- [Source types](Constants#source-types)
+- [3D primitives](Constants#3d-primitives)
