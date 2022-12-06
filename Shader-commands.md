@@ -27,7 +27,7 @@ void main() {
   fragColor = vec4(abs(1.0 - mod(time, 2.f)), mod(uv.x, 1.f), mod(uv.y, 1.f), 1.0);
 }
 "); // load a basic shader from source into first layer
-~visuals.sendMsg('/tex', 0, "shaders/shadertoy/Water.frag"); // load water shader into first layer
+~visuals.sendMsg('/tex', 0, "shaders/shadertoy/Water.frag"); // load shader from file into first layer
 ```
 
 ### Shader var
