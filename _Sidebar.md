@@ -6,6 +6,6 @@
 
 # Command Reference
 
-[Setup](2.-Setup)
+[Setup commands](2.-Setup-commands)
 
-[Camera](2.-Camera)
+[Camera commands](2.-Camera-commands)
