@@ -19,9 +19,12 @@ Examples:
 ```supercollider
 ~visuals.sendMsg('/shader', 0, "
 #version 150
+uniform float time;
+uniform vec2 resolution;
 out vec4 fragColor;
 void main() {
-  fragColor = vec4(1.0, 0, 0, 1.0);
+  vec2 uv = gl_FragCoord.xy / resolution.xy;
+  fragColor = vec4(mod(time/10.f, 1.f), mod(uv.x+time/10.f, 1.f), mod(uv.y+time/10.f, 1.f), 1.0);
 }
 "); // load a basic shader from source into first layer
 ~visuals.sendMsg('/tex', 0, "shaders/shadertoy/Water.frag"); // load water shader into first layer
