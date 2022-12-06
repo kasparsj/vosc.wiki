@@ -19,3 +19,5 @@
 [Layer commands](8.-Layer-commands)
 
 [Variable commands](9.-Variable-commands)
+
+[Light commands](10.-Light-commands)
