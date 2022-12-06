@@ -12,6 +12,8 @@
 
 - `f` toggle fullscreen
 
+- `c` toggle console
+
 - `d` toggle debug view
 
 - `g` toggle OpenGL info
