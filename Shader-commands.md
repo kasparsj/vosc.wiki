@@ -29,7 +29,11 @@ void main() {
 }
 "); // load a basic shader from source into first layer
 
-~visuals.sendMsg('/shader', 0, "shaders/shadertoy/Water.frag"); // load shader from file into first layer
+~visuals.sendMsg('/shader', 0, "shaders/shadertoy/Water.frag"); // load fragment shader from file into first layer
+
+~visuals.sendMsg('/shader', 0, "particles/DrawInstancedGeometry"); // load fragment and vertex shaders
+
+~visuals.sendMsg('/shader', 0, "grass/Grass"); // load fragment and geometry shaders
 
 ~visuals.sendMsg('/shader', 0, "https://www.shadertoy.com/view/MtSBDc"); // load a shadertoy into first layer
 ```
