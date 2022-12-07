@@ -18,6 +18,7 @@ Examples:
 ~visuals.sendMsg('/geom', 0, "plane"); // set first layer geometry to the default plane
 ~visuals.sendMsg('/geom', 0, "box"); // set first layer geometry to box/cube
 ~visuals.sendMsg('/geom', 0, "sphere"); // set first layer geometry to sphere
+~visuals.sendMsg('/geom', 0, "penguin/penguin.dae"); // load penguin model into first layer
 ```
 
 ### Geometry set
