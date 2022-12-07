@@ -13,7 +13,7 @@
 
 Arguments:
 - **target** (int|string) layer index or wildcard, e.g. "*"
-- **path** (string) path
+- **source** (string) source code or shader file path or shadertoy.com URL
 
 Examples:
 ```supercollider
