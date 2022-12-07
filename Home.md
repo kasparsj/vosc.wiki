@@ -25,7 +25,7 @@
 - `/layers/layout` [Change layout](Setup-commands#change-layout)
 
 ## Camera
-- `/cam` [Use camera](#use-camera)
+- `/cam` [Use camera](Camera-commands#use-camera)
 - `/cam/pos` [Camera position](Camera-commands#camera-position)
 - `/cam/look` [Camera look at](Camera-commands#camera-look)
 - `/cam/orbit` [Orbit camera](Camera-commands#camera-orbit)
