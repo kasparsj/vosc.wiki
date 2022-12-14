@@ -75,8 +75,6 @@
 ## Variables
 
 - `/var` [Set variable](Variable-commands#variable-set)
-- `/var/range` [Set variable range](Variable-commands#variable-range)
-- `/var/speed` [Set variable speed](Variable-commands#variable-speed)
 
 ## Lights
 
