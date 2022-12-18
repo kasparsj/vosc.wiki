@@ -14,7 +14,7 @@
 
 - `c` toggle console
 
-- `d` toggle debug view
+- `TAB` toggle debug view
 
 # Command overview
 
